@@ -3,19 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Datalist Example</title>
 </head>
-<body>
-    <section>
-        <input list="cities" value="bhavnagar" placeholder="type your city name" size="5" maxlength="10" required autocomplete="on">
+<body bgcolor="#eaf2f8" text="#0f2a44">
+
+    <h1 align="center"><font color="#0f2a44" face="arial">Choose Your City</font></h1>
+    <hr color="#f2a900" size="4" width="60%">
+
+    <!-- Datalist = type karte time sujhaav (suggestion) deta hai -->
+    <!-- input ka list aur datalist ka id ek jaisa hona chahiye -->
+    <input list="cities" placeholder="Type your city name" size="30" required autocomplete="on">
+
     <datalist id="cities">
-        <option value="bhavnagar"></option>
-        <option value="ahemdabad"></option>
-        <option value="mehsana"></option>
-        <option value="damnagar"></option>
-        <option value="amreli"></option>
-        <option value="lathi"></option>
-       
-    </section>
+        <option value="Bhavnagar">
+        <option value="Ahmedabad">
+        <option value="Mehsana">
+        <option value="Damnagar">
+        <option value="Amreli">
+        <option value="Lathi">
+    </datalist>
+
 </body>
 </html>
